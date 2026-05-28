@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Mango Valley</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Mango Valley</h1>
+            <p>Torneo Internacional de Desarrollo de Aplicaciones</p>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="registros.html" class="active">Registros</a></li>
+            <li><a href="categorias.html">Categorías</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Registro de Participantes</h1>
+            <p>Inscríbete en la próxima edición de Mango Valley</p>
+        </div>
+    </section>
+    
+    <!-- Registration Form -->
+    <section class="registration scroll-reveal">
+        <div class="container">
+            <div class="registration-card">
+                <h2>Formulario de Inscripción</h2>
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo *</label>
+                        <input type="text" id="name" name="name" required placeholder="Ej: Juan Pérez">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="juan@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="country">País *</label>
+                        <select id="country" name="country" required>
+                            <option value="">Selecciona tu país</option>
+                            <option value="argentina">Argentina</option>
+                            <option value="brasil">Brasil</option>
+                            <option value="canada">Canadá</option>
+                            <option value="china">China</option>
+                            <option value="espana">España</option>
+                            <option value="francia">Francia</option>
+                            <option value="mexico">México</option>
+                            <option value="usa">Estados Unidos</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="category">Categoría de Competencia *</label>
+                        <select id="category" name="category" required>
+                            <option value="">Selecciona una categoría</option>
+                            <option value="mobile">Aplicaciones Móviles</option>
+                            <option value="desktop">Aplicaciones Desktop</option>
+                            <option value="web">Aplicaciones Web</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="project">Nombre del Proyecto *</label>
+                        <input type="text" id="project" name="project" required placeholder="Ej: EcoTrack">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="team">¿Cuentas con equipo?</label>
+                        <select id="team" name="team">
+                            <option value="no">No, participaré individualmente</option>
+                            <option value="si">Sí, tengo equipo</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="experience">Nivel de Experiencia</label>
+                        <select id="experience" name="experience">
+                            <option value="principiante">Principiante</option>
+                            <option value="intermedio">Intermedio</option>
+                            <option value="avanzado">Avanzado</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Descripción del Proyecto</label>
+                        <textarea id="description" name="description" rows="4" placeholder="Describe brevemente tu proyecto..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Registrarse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Registration List -->
+    <section class="registration-list scroll-reveal">
+        <div class="container">
+            <h2>Participantes Registrados</h2>
+            <div class="registrations-table-wrapper">
+                <table class="registrations-table">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Email</th>
+                            <th>País</th>
+                            <th>Categoría</th>
+                            <th>Proyecto</th>
+                            <th>Fecha Registro</th>
+                        </tr>
+                    </thead>
+                    <tbody id="registrationsList">
+                        <!-- Registrations will be added here dynamically -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mango Valley</h3>
+                    <p>Torneo de Desarrollo de Aplicaciones Móviles, Desktop y Web</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="portafolio.html">Portafolio</a></li>
+                        <li><a href="acerca.html">Acerca de</a></li>
+                        <li><a href="registros.html">Registros</a></li>
+                        <li><a href="categorias.html">Categorías</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>Email: info@mangovalley.dev</p>
+                    <p>Teléfono: +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mango Valley. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Registration form functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const registrationForm = document.getElementById('registrationForm');
+            const registrationsList = document.getElementById('registrationsList');
+            
+            // Load existing registrations from localStorage
+            let registrations = JSON.parse(localStorage.getItem('mangoValleyRegistrations') || '[]');
+            
+            // Display existing registrations
+            function displayRegistrations() {
+                registrationsList.innerHTML = '';
+                registrations.forEach(reg => {
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${reg.name}</td>
+                        <td>${reg.email}</td>
+                        <td>${getCountryName(reg.country)}</td>
+                        <td>${getCategoryName(reg.category)}</td>
+                        <td>${reg.project}</td>
+                        <td>${reg.date}</td>
+                    `;
+                    registrationsList.appendChild(row);
+                });
+            }
+            
+            function getCountryName(value) {
+                const countries = {
+                    argentina: 'Argentina', brasil: 'Brasil', canada: 'Canadá',
+                    china: 'China', espana: 'España', francia: 'Francia',
+                    mexico: 'México', usa: 'Estados Unidos', otro: 'Otro'
+                };
+                return countries[value] || value;
+            }
+            
+            function getCategoryName(value) {
+                const categories = {
+                    mobile: 'Móvil', desktop: 'Desktop', web: 'Web'
+                };
+                return categories[value] || value;
+            }
+            
+            // Form submission
+            registrationForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = {
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value,
+                    country: document.getElementById('country').value,
+                    category: document.getElementById('category').value,
+                    project: document.getElementById('project').value,
+                    team: document.getElementById('team').value,
+                    experience: document.getElementById('experience').value,
+                    description: document.getElementById('description').value,
+                    date: new Date().toLocaleDateString('es-ES')
+                };
+                
+                registrations.push(formData);
+                localStorage.setItem('mangoValleyRegistrations', JSON.stringify(registrations));
+                
+                // Reset form
+                registrationForm.reset();
+                
+                // Show success message
+                alert('¡Registro exitoso! Te has inscrito correctamente.');
+                
+                // Update display
+                displayRegistrations();
+            });
+            
+            // Initial display
+            displayRegistrations();
+        });
+    </script>
+</body>
+</html>

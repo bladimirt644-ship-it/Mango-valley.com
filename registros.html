@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registros - Mango Valley</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Mango Valley</h1>
+            <p>Torneo Internacional de Desarrollo de Aplicaciones</p>
+        </div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="portafolio.html">Portafolio</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="registros.html" class="active">Registros</a></li>
+            <li><a href="categorias.html">Categorías</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Registros y Resultados</h1>
+            <p>Consulta los registros de participantes y resultados de ediciones anteriores</p>
+        </div>
+    </section>
+    
+    <!-- Tabs for Records -->
+    <section class="records-tabs scroll-reveal">
+        <div class="container">
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="participants">Participantes</button>
+                <button class="tab-btn" data-tab="winners">Ganadores</button>
+                <button class="tab-btn" data-tab="projects">Proyectos</button>
+                <button class="tab-btn" data-tab="stats">Estadísticas</button>
+                <button class="tab-btn" data-tab="register">Registrarse</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Tab Content -->
+    <section class="tab-content">
+        <div class="container">
+            <!-- Participants Tab -->
+            <div class="tab-panel active" id="participants">
+                <h2>Participantes de Ediciones Anteriores</h2>
+                <div class="participants-search scroll-reveal">
+                    <input type="text" placeholder="Buscar por nombre, país o proyecto...">
+                    <select>
+                        <option value="all">Todos los Países</option>
+                        <option value="usa">Estados Unidos</option>
+                        <option value="canada">Canadá</option>
+                        <option value="mexico">México</option>
+                        <option value="spain">España</option>
+                        <option value="argentina">Argentina</option>
+                    </select>
+                    <button class="btn-search">Buscar</button>
+                </div>
+                
+                <div class="participants-table scroll-reveal">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>País</th>
+                                <th>Categoría</th>
+                                <th>Proyecto</th>
+                                <th>Año</th>
+                                <th>Resultado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>María González</td>
+                                <td>España</td>
+                                <td>Móvil</td>
+                                <td>EcoTrack</td>
+                                <td>2024</td>
+                                <td>Finalista</td>
+                            </tr>
+                            <tr>
+                                <td>James Wilson</td>
+                                <td>Estados Unidos</td>
+                                <td>Web</td>
+                                <td>LearnFlow</td>
+                                <td>2024</td>
+                                <td>Ganador 1er Lugar</td>
+                            </tr>
+                            <tr>
+                                <td>Li Wei</td>
+                                <td>China</td>
+                                <td>Desktop</td>
+                                <td>DesignPro Suite</td>
+                                <td>2024</td>
+                                <td>Semifinalista</td>
+                            </tr>
+                            <tr>
+                                <td>Isabella Costa</td>
+                                <td>Brasil</td>
+                                <td>Móvil</td>
+                                <td>FitLife Coach</td>
+                                <td>2024</td>
+                                <td>Ganadora 2do Lugar</td>
+                            </tr>
+                            <tr>
+                                <td>Alexandre Dubois</td>
+                                <td>Francia</td>
+                                <td>Web</td>
+                                <td>HealthConnect</td>
+                                <td>2024</td>
+                                <td>Finalista</td>
+                            </tr>
+                            <tr>
+                                <td>Sarah Chen</td>
+                                <td>Canadá</td>
+                                <td>Desktop</td>
+                                <td>CodeEditor X</td>
+                                <td>2024</td>
+                                <td>Ganadora 1er Lugar</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Winners Tab -->
+            <div class="tab-panel" id="winners">
+                <h2>Ganadores por Categoría</h2>
+                <div class="winners-banner scroll-reveal">
+                    <img src="https://www.mango-valley.com/images/ganadores%20mango%20invierno2024.png" alt="Ganadores Mango Valley Invierno 2024" class="winners-image">
+                </div>
+                <div class="winners-banner scroll-reveal">
+                    <img src="https://www.mango-valley.com/images/ganadores%20mango%202024.png" alt="Ganadores Mango Valley 2024" class="winners-image">
+                </div>
+            </div>
+            
+            <!-- Projects Tab -->
+            <div class="tab-panel" id="projects">
+                <h2>Proyectos Destacados</h2>
+                <div class="projects-padlet scroll-reveal">
+                    <div class="padlet-wrapper">
+                        <iframe src="https://padlet.com/padlets/wz10qvtrj95rpf33" 
+                                width="100%" 
+                                height="600" 
+                                frameborder="0" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Stats Tab -->
+            <div class="tab-panel" id="stats">
+                <h2>Estadísticas Históricas</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>6</h3>
+                        <p>Ediciones Completadas</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>20+</h3>
+                        <p>Participantes Totales</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1+</h3>
+                        <p>Países Representados</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>300+</h3>
+                        <p>Proyectos Desarrollados</p>
+                    </div>
+                </div>
+                
+                <div class="stats-chart">
+                    <h3>Participantes por Año</h3>
+                    <div class="chart-container">
+                        <div class="chart-bar" style="height: 20px;">2019: 10 participantes</div>
+                        <div class="chart-bar" style="height: 40px;">2020: 15 participantes</div>
+                        <div class="chart-bar" style="height: 60px;">2021: 20 participantes</div>
+                        <div class="chart-bar" style="height: 80px;">2022: 25 participantes</div>
+                        <div class="chart-bar" style="height: 100px;">2023: 23 participantes</div>
+                        <div class="chart-bar" style="height: 120px;">2024: 27 participantes (proyectado)</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Register Tab -->
+            <div class="tab-panel" id="register">
+                <h2>Registrarse para el Torneo</h2>
+                <div class="registration-form-wrapper scroll-reveal">
+                    <form id="registrationForm" class="registration-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="reg-name">Nombre Completo *</label>
+                                <input type="text" id="reg-name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="reg-email">Email *</label>
+                                <input type="email" id="reg-email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="reg-country">País *</label>
+                                <select id="reg-country" name="country" required>
+                                    <option value="">Selecciona tu país</option>
+                                    <option value="argentina">Argentina</option>
+                                    <option value="brasil">Brasil</option>
+                                    <option value="canada">Canadá</option>
+                                    <option value="china">China</option>
+                                    <option value="espana">España</option>
+                                    <option value="francia">Francia</option>
+                                    <option value="mexico">México</option>
+                                    <option value="usa">Estados Unidos</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="reg-category">Categoría *</label>
+                                <select id="reg-category" name="category" required>
+                                    <option value="">Selecciona categoría</option>
+                                    <option value="mobile">Móvil</option>
+                                    <option value="desktop">Desktop</option>
+                                    <option value="web">Web</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reg-project">Nombre del Proyecto *</label>
+                            <input type="text" id="reg-project" name="project" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reg-description">Descripción del Proyecto</label>
+                            <textarea id="reg-description" name="description" rows="3"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reg-experience">Nivel de Experiencia</label>
+                            <select id="reg-experience" name="experience">
+                                <option value="principiante">Principiante</option>
+                                <option value="intermedio">Intermedio</option>
+                                <option value="avanzado">Avanzado</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Registrarse al Torneo</button>
+                    </form>
+                </div>
+                
+                <div class="registrations-list-wrapper scroll-reveal">
+                    <h3>Lista de Participantes Registrados</h3>
+                    <table class="registrations-table" id="registrationsTable">
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Email</th>
+                                <th>País</th>
+                                <th>Categoría</th>
+                                <th>Proyecto</th>
+                                <th>Fecha Registro</th>
+                            </tr>
+                        </thead>
+                        <tbody id="registrationsList">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mango Valley</h3>
+                    <p>Torneo de Desarrollo de Aplicaciones Móviles, Desktop y Web</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="portafolio.html">Portafolio</a></li>
+                        <li><a href="acerca.html">Acerca de</a></li>
+                        <li><a href="registros.html">Registros</a></li>
+                        <li><a href="categorias.html">Categorías</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>Email: bladimirt644@gmail.com</p>
+                    <p>Teléfono: +52 669-261-9730</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mango Valley. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabPanels = document.querySelectorAll('.tab-panel');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const tabId = this.getAttribute('data-tab');
+                    
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    tabPanels.forEach(panel => panel.classList.remove('active'));
+                    
+                    const targetPanel = document.getElementById(tabId);
+                    if (targetPanel) targetPanel.classList.add('active');
+                });
+            });
+            
+            const searchInput = document.querySelector('.participants-search input');
+            const searchSelect = document.querySelector('.participants-search select');
+            const searchBtn = document.querySelector('.btn-search');
+            const tableRows = document.querySelectorAll('.participants-table tbody tr');
+            
+            function filterParticipants() {
+                const searchTerm = searchInput.value.toLowerCase();
+                const selectedCountry = searchSelect.value;
+                
+                tableRows.forEach(row => {
+                    const cells = row.querySelectorAll('td');
+                    const name = cells[0].textContent.toLowerCase();
+                    const country = cells[1].textContent.toLowerCase();
+                    const category = cells[2].textContent.toLowerCase();
+                    const project = cells[3].textContent.toLowerCase();
+                    
+                    const matchesSearch = name.includes(searchTerm) || project.includes(searchTerm) || category.includes(searchTerm);
+                    const matchesCountry = selectedCountry === 'all' || country.toLowerCase().includes(selectedCountry.toLowerCase());
+                    
+                    row.style.display = (matchesSearch && matchesCountry) ? '' : 'none';
+                });
+            }
+            
+            if (searchBtn) searchBtn.addEventListener('click', filterParticipants);
+            if (searchInput) searchInput.addEventListener('keyup', e => { if (e.key === 'Enter') filterParticipants(); });
+            if (searchSelect) searchSelect.addEventListener('change', filterParticipants);
+            
+            const regForm = document.getElementById('registrationForm');
+            const regList = document.getElementById('registrationsList');
+            let registrations = JSON.parse(localStorage.getItem('mangoValleyRegistrations') || '[]');
+            
+            function getCountryName(val) {
+                const map = {argentina:'Argentina', brasil:'Brasil', canada:'Canadá', china:'China', espana:'España', francia:'Francia', mexico:'México', usa:'Estados Unidos'};
+                return map[val] || val;
+            }
+            
+            function getCategoryName(val) {
+                const map = {mobile:'Móvil', desktop:'Desktop', web:'Web'};
+                return map[val] || val;
+            }
+            
+            function renderRegistrations() {
+                regList.innerHTML = '';
+                registrations.forEach((r, index) => {
+                    const row = document.createElement('tr');
+                    row.className = 'clickable-row';
+                    row.setAttribute('data-index', index);
+                    row.innerHTML = `<td>${r.name}</td><td>${r.email}</td><td>${getCountryName(r.country)}</td><td>${getCategoryName(r.category)}</td><td>${r.project}</td><td>${r.date}</td>`;
+                    regList.appendChild(row);
+                });
+                
+                document.querySelectorAll('.clickable-row').forEach(row => {
+                    row.addEventListener('click', function() {
+                        showParticipantDetails(registrations[this.getAttribute('data-index')]);
+                    });
+                });
+            }
+            
+            function showParticipantDetails(reg) {
+                const modal = document.createElement('div');
+                modal.className = 'participant-modal';
+                modal.innerHTML = `
+                    <div class="modal-content">
+                        <span class="modal-close">&times;</span>
+                        <h2>${reg.name}</h2>
+                        <div class="participant-details-grid">
+                            <div class="detail-item"><strong>Email:</strong> ${reg.email}</div>
+                            <div class="detail-item"><strong>País:</strong> ${getCountryName(reg.country)}</div>
+                            <div class="detail-item"><strong>Categoría:</strong> ${getCategoryName(reg.category)}</div>
+                            <div class="detail-item"><strong>Proyecto:</strong> ${reg.project}</div>
+                            ${reg.description ? `<div class="detail-item full-width"><strong>Descripción:</strong> ${reg.description}</div>` : ''}
+                            ${reg.experience ? `<div class="detail-item"><strong>Experiencia:</strong> ${reg.experience}</div>` : ''}
+                        </div>
+                    </div>
+                `;
+                document.body.appendChild(modal);
+                modal.querySelector('.modal-close').onclick = () => modal.remove();
+                modal.onclick = e => { if (e.target === modal) modal.remove(); };
+            }
+            
+            if (regForm) {
+                regForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const data = {
+                        name: document.getElementById('reg-name').value,
+                        email: document.getElementById('reg-email').value,
+                        country: document.getElementById('reg-country').value,
+                        category: document.getElementById('reg-category').value,
+                        project: document.getElementById('reg-project').value,
+                        description: document.getElementById('reg-description').value,
+                        experience: document.getElementById('reg-experience').value,
+                        date: new Date().toLocaleDateString('es-ES')
+                    };
+                    registrations.push(data);
+                    localStorage.setItem('mangoValleyRegistrations', JSON.stringify(registrations));
+                    regForm.reset();
+                    alert('¡Registro exitoso! Gracias por inscribirte.');
+                    renderRegistrations();
+                });
+            }
+            
+            renderRegistrations();
+        });
+    </script>
+</body>
+</html>
